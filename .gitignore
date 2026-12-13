@@ -1,0 +1,18 @@
+/build/
+/DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# Keep locally supplied runtimes, fonts and test payloads out of source control.
+/Decant/Resources/wine_template/*
+!/Decant/Resources/wine_template/.gitkeep
+/Decant/Resources/Fonts/*
+!/Decant/Resources/Fonts/.gitkeep
+*.app/
+*.dmg
+*.exe
+*.dll
+*.ttf
+*.otf
+*.tar.xz

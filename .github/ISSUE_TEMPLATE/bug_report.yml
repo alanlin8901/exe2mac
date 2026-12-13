@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a problem with the Decant interface or packaging process.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If a particular Windows program fails to run, use the **App compatibility** form.
+        Remove usernames, private paths and sensitive values from logs and screenshots before posting.
+  - type: input
+    id: version
+    attributes:
+      label: Decant version or commit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: macOS version and processor
+      placeholder: "macOS 14.7, Apple M2"
+    validations:
+      required: true
+  - type: input
+    id: wine
+    attributes:
+      label: Wine build and source
+      placeholder: "Gcenx 11.0_1, selected local template"
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the input type, relevant options and the stage where the problem occurs.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant log lines
+      description: Expand the log in Decant and paste the error with a few surrounding lines.
+      render: text

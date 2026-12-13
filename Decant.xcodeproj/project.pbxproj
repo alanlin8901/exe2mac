@@ -1,0 +1,288 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* DecantApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* DecantApp.swift */; };
+		A10000000000000000000002 /* BuildConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* BuildConfig.swift */; };
+		A10000000000000000000003 /* ConverterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* ConverterViewModel.swift */; };
+		A10000000000000000000004 /* ProcessRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* ProcessRunner.swift */; };
+		A10000000000000000000005 /* PEIconExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* PEIconExtractor.swift */; };
+		A10000000000000000000006 /* DMGBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* DMGBuilder.swift */; };
+		A10000000000000000000007 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* ContentView.swift */; };
+		A10000000000000000000008 /* DropZoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* DropZoneView.swift */; };
+		A10000000000000000000009 /* LogConsoleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* LogConsoleView.swift */; };
+		A1000000000000000000000A /* Decant.icns in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* Decant.icns */; };
+		A1000000000000000000000D /* wine_template in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* wine_template */; };
+		A1000000000000000000000E /* Fonts in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* Fonts */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* DecantApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecantApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* BuildConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildConfig.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* ConverterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConverterViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* ProcessRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessRunner.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* PEIconExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PEIconExtractor.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* DMGBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMGBuilder.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* DropZoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropZoneView.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* LogConsoleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogConsoleView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* Decant.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Decant.icns; sourceTree = "<group>"; };
+		A2000000000000000000000B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2000000000000000000000C /* Decant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Decant.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000000D /* wine_template */ = {isa = PBXFileReference; lastKnownFileType = folder; path = wine_template; sourceTree = "<group>"; };
+		A2000000000000000000000E /* Fonts */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Fonts; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000002 /* Decant */,
+				A40000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* Decant */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* DecantApp.swift */,
+				A40000000000000000000003 /* Models */,
+				A40000000000000000000004 /* ViewModels */,
+				A40000000000000000000005 /* Services */,
+				A40000000000000000000006 /* Views */,
+				A40000000000000000000007 /* Resources */,
+				A2000000000000000000000B /* Info.plist */,
+			);
+			path = Decant;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000002 /* BuildConfig.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000003 /* ConverterViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000004 /* ProcessRunner.swift */,
+				A20000000000000000000005 /* PEIconExtractor.swift */,
+				A20000000000000000000006 /* DMGBuilder.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000007 /* ContentView.swift */,
+				A20000000000000000000008 /* DropZoneView.swift */,
+				A20000000000000000000009 /* LogConsoleView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000A /* Decant.icns */,
+				A2000000000000000000000D /* wine_template */,
+				A2000000000000000000000E /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000C /* Decant.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* Decant */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000002 /* Target configurations */;
+			buildPhases = (
+				A30000000000000000000002 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A30000000000000000000003 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = Decant;
+			productName = Decant;
+			productReference = A2000000000000000000000C /* Decant.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = A90000000000000000000001 /* Project configurations */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000000000000000000001;
+			productRefGroup = A40000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* Decant */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000A /* Decant.icns in Resources */,
+				A1000000000000000000000D /* wine_template in Resources */,
+				A1000000000000000000000E /* Fonts in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* DecantApp.swift in Sources */,
+				A10000000000000000000002 /* BuildConfig.swift in Sources */,
+				A10000000000000000000003 /* ConverterViewModel.swift in Sources */,
+				A10000000000000000000004 /* ProcessRunner.swift in Sources */,
+				A10000000000000000000005 /* PEIconExtractor.swift in Sources */,
+				A10000000000000000000006 /* DMGBuilder.swift in Sources */,
+				A10000000000000000000007 /* ContentView.swift in Sources */,
+				A10000000000000000000008 /* DropZoneView.swift in Sources */,
+				A10000000000000000000009 /* LogConsoleView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A80000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A80000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A80000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Decant/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.decant;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		A80000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Decant/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.decant;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A90000000000000000000001 /* Project configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000000000000000000001 /* Debug */,
+				A80000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000002 /* Target configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000000000000000000003 /* Debug */,
+				A80000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A60000000000000000000001 /* Project object */;
+}

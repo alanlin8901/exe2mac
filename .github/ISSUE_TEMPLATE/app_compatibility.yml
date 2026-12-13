@@ -1,0 +1,73 @@
+name: App compatibility
+description: Share a Windows app that works, partially works or fails with Decant.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Include the Windows app name and version in the issue title. Reports of successful tests are welcome.
+        Remove usernames, private paths and sensitive values from logs and screenshots before posting.
+  - type: input
+    id: program
+    attributes:
+      label: Windows app name, version and architecture
+      placeholder: "Notepad++ 8.9.9.1 x64, installer"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: What did you select in Decant?
+      options:
+        - Single .exe file
+        - Program folder
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: macOS version and processor
+      placeholder: "macOS 14.7, Apple M2"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Decant version or commit
+    validations:
+      required: true
+  - type: input
+    id: wine
+    attributes:
+      label: Wine build and source
+      placeholder: "Gcenx 11.0_1, bundled template"
+    validations:
+      required: true
+  - type: dropdown
+    id: packaging
+    attributes:
+      label: Did Decant create the DMG?
+      options:
+        - DMG created
+        - Packaging failed
+    validations:
+      required: true
+  - type: dropdown
+    id: launch
+    attributes:
+      label: What happened when you opened the packaged app?
+      options:
+        - App ran and tested features worked
+        - App opened with some problems
+        - Only the installer started
+        - App failed to open or crashed
+        - Launch untested
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Test details
+      description: Include the entry .exe, changed settings, features you tried and any error messages.
+    validations:
+      required: true
